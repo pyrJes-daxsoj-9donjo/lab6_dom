@@ -1,0 +1,74 @@
+/* Основные стили */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 30px;
+    background-color: #faf5ff;
+    color: #4a3b5c;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Кнопки */
+button {
+    background-color: #e6d9f2;
+    color: #3e2c4f;
+    border: 2px solid #cbb2e0;
+    padding: 10px 16px;
+    margin: 8px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #d8c0f0;
+    border-color: #b28ad0;
+    transform: scale(1.02);
+}
+
+/* Блок контента */
+#contentBlock {
+    background-color: #f1e7fc;
+    border-left: 8px solid #b594d6;
+    padding: 15px 20px;
+    margin: 20px 0;
+    border-radius: 20px;
+    font-style: italic;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Класс для подсветки */
+.highlight {
+    background-color: #d9c4f5;
+    color: #2a1a38;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 16px;
+    border: 2px dashed #a47ac5;
+}
+
+/* Лавандовая тема (тёмно-лавандовая) */
+.lavender-theme {
+    background-color: #2e1b3c;
+    color: #f0e2ff;
+}
+
+.lavender-theme button {
+    background-color: #5d3f7a;
+    color: #f3e8ff;
+    border-color: #9a7fc9;
+}
+
+.lavender-theme #contentBlock {
+    background-color: #3e2952;
+    border-left-color: #c09be6;
+    color: #f3e5ff;
+}
+
+.lavender-theme .highlight {
+    background-color: #6a4e87;
+    color: #faf0ff;
+    border-color: #cbb2ff;
+}
